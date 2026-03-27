@@ -1,0 +1,10 @@
+node_modules/
+data/
+.env
+dist/
+public/uploads/*.webp
+public/uploads/*.jpg
+public/uploads/*.jpeg
+public/uploads/*.png
+public/uploads/*.mp4
+public/uploads/*.mov
