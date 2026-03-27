@@ -13,7 +13,10 @@ let SQL = null;
 
 // Inicializar sql.js
 async function initDB() {
-  SQL = await initSqlJs();
+  const wasmBinaryPath = require.resolve('sql.js/dist/sql-wasm.wasm');
+  SQL = await initSqlJs({
+    locateFile: () => wasmBinaryPath,
+  });
   
   // Crear carpeta si no existe
   if (!fs.existsSync(dataDir)) {
